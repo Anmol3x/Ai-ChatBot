@@ -1,6 +1,6 @@
-# StarVish AI Bot
+#  AI Bot
 
-StarVish AI Bot is an open-source AI chatbot that’s simple, flexible, and easy to use. You can use it to build smart assistants for anything — from personal productivity to chatting on Discord. It’s fully customizable and ready to be integrated wherever you need it.
+ AI Bot is an open-source AI chatbot that’s simple, flexible, and easy to use. You can use it to build smart assistants for anything — from personal productivity to chatting on Discord. It’s fully customizable and ready to be integrated wherever you need it.
 
 ---
 
@@ -16,7 +16,7 @@ StarVish AI Bot is an open-source AI chatbot that’s simple, flexible, and easy
 
 ## 🧠 How It Works
 
-StarVish uses modern NLP models and smart conversation flows to generate helpful responses. You can connect it to AI APIs or local models depending on your setup.
+AiChatBot uses modern NLP models and smart conversation flows to generate helpful responses. You can connect it to AI APIs or local models depending on your setup.
 
 ---
 
@@ -24,7 +24,7 @@ StarVish uses modern NLP models and smart conversation flows to generate helpful
 
 ```bash
 # Clone the repo
-git clone https://github.com/NothingTheking/starvish
+git clone https://github.com/Anmol3x/Ai-ChatBot
 
 # Go into the folder
 cd starvish
@@ -68,8 +68,8 @@ Once the bot is running, you can chat with it directly in Discord or in the term
 Example:
 
 ```
-User: Hi StarVish, how’s the weather today?
-StarVish: It's sunny and 25°C where you are. Perfect day for a walk!
+User: Hi AiChatBot, how’s the weather today?
+AiChatBot: It's sunny and 25°C where you are. Perfect day for a walk!
 ```
 
 ---
@@ -78,7 +78,7 @@ StarVish: It's sunny and 25°C where you are. Perfect day for a walk!
 
 You don’t need your own server. Use the hosted version:
 
-[Add StarVish AI Bot to Discord](https://discord.com/oauth2/authorize?client_id=1423581217013629000&permissions=8&integration_type=0&scope=bot)
+[Add AI Bot to Discord](https://discord.com/oauth2/authorize?client_id=1423581217013629000&permissions=8&integration_type=0&scope=bot)
 
 Then run:
 
